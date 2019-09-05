@@ -72,6 +72,9 @@ As for what I hope to achieve, I hope to learn more about the user experience in
 I am good at the interface design of the mobile application. I can use photoshop illustrator and XD. In the actual project, I think I can use my interface design to complete the application interface design. Data visualization design is also my strength. Besides, I am also good at data summary of user experience and can give iterative design through user feedback.
 
 ### Yihe Chen
+I am good at video producing and photo taking. I can provide such visual materials for our teams. Some knowledge related to web design are also equipped, including Photoshop, html, css, and Python. I will try my best to support my team. I also do well in information analysis, which help organize the whole text more logical and trustworthy. But my weakness is coding, which is also a trouble for the whole working process. I am trying to study more relevant knowledge in this area. Last semester, I did a lot of work in prototype in human-interaction design course, which accumulate much experience of making a prototype. In this area, I have the ability to assist my teammate to complete the prototypes.
+My bachelor degree is Television and Radio, which belongs to journalism college in my university. I am skilled at giving interviews. Compared to other teammates, I would less embarrassed to face my interviewees and know how to dig out useful information from the conversation. 
+
 
 
 ### Runan Chen
@@ -89,7 +92,7 @@ As for the challenges we face, firstly, all of our group members are busy with t
 Our project is faced with both opportunities and risks. On the one hand, more and more people want to prevent obesity through exercise, but they often fall halfway because of lack of perseverance. Although there are a lot of fitness applications on the market, very few products can really meet the needs of users. Due to the large number of competitive products, we can easily analyze similar products to get inspiration and improvement directions to better meet user needs. On the other hand, there will be many similar products in the market, so our products will face fierce market competition. Only by making creative features can we win the favor of users. We incorporate sports game features into our applications to encourage more people to participate in outdoor sports. But the difficulty is how to make people quickly understand the game content and how to keep users fresh on sports games. So that we not only need to constantly update the sports and entertainment functions to meet people's entertainment and fitness needs, but also to make easy-to-understand tutorial tips to help people get started quickly.
 
 ### R (Responses)
-As for the potential stakeholders, the people who want to use the application to monitoring exercise data will think that our sports function does not meet professional needs. Some users may be confused about the functionality on the interface when they use it. 
+As for the potential stakeholders, We have added AR technology to the application to show the calorie content in the food. People may be curious about this new technology in the early stages of use, but may later become accustomed to this technology. When people participate in sports games with others, there may be security concerns. People are excited when they see that their calorie intake is decreasing as they exercise.
 
 ## Reference					
 Hartson, R., & Pyla, P. (2012). The UX Book: Process and Guidelines for Ensuring a Quality User Experience. Joyce et al. (2016) “Mobile application usability: heuristic evaluation and evaluation of heuristics” In Advances in Human Factors, Software, and Systems Engineering
