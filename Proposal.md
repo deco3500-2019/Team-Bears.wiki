@@ -73,6 +73,7 @@ I am good at the interface design of the mobile application. I can use photoshop
 
 ### Yihe Chen
 I am good at video producing and photo taking. I can provide such visual materials for our teams. Some knowledge related to web design are also equipped, including Photoshop, html, css, and Python. I will try my best to support my team. I also do well in information analysis, which help organize the whole text more logical and trustworthy. But my weakness is coding, which is also a trouble for the whole working process. I am trying to study more relevant knowledge in this area. Last semester, I did a lot of work in prototype in human-interaction design course, which accumulate much experience of making a prototype. In this area, I have the ability to assist my teammate to complete the prototypes.
+
 My bachelor degree is Television and Radio, which belongs to journalism college in my university. I am skilled at giving interviews. Compared to other teammates, I would less embarrassed to face my interviewees and know how to dig out useful information from the conversation. 
 
 
