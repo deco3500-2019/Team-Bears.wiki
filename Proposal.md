@@ -1,4 +1,4 @@
-## Introduction 
+![](https://imgur.com/dlsCHDS)## Introduction 
 ### About our project
 There is a distinct issue of great concern of people who have caught our much attention: Physical health and obesity. Obesity is a medical condition which means accumulates body fat to a certain extent, which causes some possible negative impact on health ("Obesity and overweight,'' 2019).  It is considered that it is normally caused by “a combination of excessive food intake, lack of physical activity, and genetic susceptibility.'' (Yazdi FT, Clee SM, Meyre D,2015) Every year, in every country, the cost of weight loss people have consumed is shockingly high and even has a significant impact on the national economy, such as $190.2 billion in the US which has occupied 20.6% in all medical expenditures and $21 billion in Australia.(Cummings, Laura, 2003)obesity preventions have significant potential possibilities to improve public health and reduce society's obesity cost. The most common way as people widely known is doing exercise and diet control to deal with the problem. Some people get into trouble because of obesity and wish to solve the problem through exercise. Some people’s main purpose is building strong muscles and losing body fat by specific training, which makes him or her looks more masculine or more beautiful. From the interview and previous exploring, we noticed that more and more people have an awareness of the importance of doing exercise and diet control to keep healthy. At the same time, a remarkable problem came to light. Even though people have a strong fitness consciousness today, a lack of enough motivation and Lazy inertia hold them back which causes that they don’t insist on doing exercise and going on a diet for a long time. Some people’s reason to quit doing exercise is that they cannot view how much progress they have made.
 To tackle these problems, we want to design an application related to exercise with entertainment to encourage people to do exercise and keep a diet. The application can track data of food calorie intake and consumption, which means that users have an opportunity to check how much progress they have made in everyday life. It could be one of the motivations for them to keep going as a daily habit. Another motivation is its entertainment. Players battle for occupying more areas through running or walking, which seems like drawing a picture on the ground. Users gain interests and positive feelings in doing exercise in an enchanted way. The combination of games and exercise may change some people’s stereotypes about sport: it can be fun and easy instead of boring. 
@@ -55,6 +55,41 @@ The second function is the exercise function, which allows people to exercise by
 ## Plan of Work 
 ### Overall plan
 he plan of the mobile application work will be separated into four parts, as following initial requirement and design, prototype and evaluation, Iteration and Evaluation and final Prototype. ­Based on the  “iterative, evaluation-centered UX lifecycle” , we conduct our mobile application design work in each part.(Hartson& Pyla, 2009) All of the processes will help us to design the mobile application more reasonable.
+![imgur](https://imgur.com/dlsCHDS.png)
+### Prototype Step
+With the prototype,we will design the prototype from lo-fi prototype to hi-fi prototype.In each step,will according the last feedback result revise it. Furthermore,The actual style of the prototype is a simple and modern design style. Users will design the overall functional design. For color design, our prototype color will be mainly intense, and the theme color will not exceed four types of colors.
+### Evaluation Step
+In the Evaluation Phase, we will first perform the user test. Then we will use the SUS and TAM methods to analyze the data given by the user test. Finally, we will summarize the data of the analysis, and provide the results and improved ways of each round of evaluation. The prototype will proceed to the next step based on this evaluation result.
+![imgur](https://imgur.com/M8ESddE.png)
+## Team Glacier
+### Wentai Ouyang
+My strength would be design and front-end programming. I am familiar with different kinds of graphic design softwares like Adobe illustrator, photoshop and coreldraw and I can also use Adobe XD and sketch to make the high-fidelity prototype. In terms of the programming, I have some experience with multiple languages like Python, Javascript and C. I also have learned HTML, CSS and React and I hope to get more knowledge in the project. My weakness would be that doing things not carefully enough, and sometimes would forget important things. Sometimes I am not decisive enough to do things, I will hesitate. 
+
+As for what I hope to achieve, I hope to learn more about the user experience in this project, and learn the advantages of others from the teammates and classmates in order to improve myself.
+
+
+### Yuanyuan Wei
+I am good at the interface design of the mobile application. I can use photoshop illustrator and XD. In the actual project, I think I can use my interface design to complete the application interface design. Data visualization design is also my strength. Besides, I am also good at data summary of user experience and can give iterative design through user feedback.
+
+### Yihe Chen
+
+
+### Runan Chen
+
+## Score Analysis 
+The SCORE analysis is a kind of strategy methodology and checklist. Like SWOT analysis, it can be used for quick assessment of strategic issues. In the next, we will analyse our project and team for S(Strengths), C(Challenges), O(Options) and R(Responses) four aspects.
+
+### S(Strengths):
+Firstly, in our team, all of our team members are majoring in interaction design, in the same professional background, our communication will be easier and we can better understand each other's ideas. Our team members are students in the second or third semester. Most of them have already studied design thinking and HCI's design methods, so it is much easier for us to use design methods to promote project execution. What’s more, most of our members have a spirit of exploration, so we are happy to face difficulties and solve problems. In terms of the strengths of our project, The target user group is the people who want to people who want to prevent obesity, this type of people is very common in daily life, so it is convenient for us to conduct user research.
+
+### C(Challenges):
+As for the challenges we face, firstly, all of our group members are busy with their studies, so apart from the regular meeting and the class time, we can only communicate through social media, which has a certain impact on the efficiency of our completed projects. What’s more, the challenges would be caused by the lack of inspiration and imagination. The emergency problems and illness will also hindering the progress of our project. As for our project, the challenge may be arise from the confusion about the unreasonable division of labor. What’s more, we will also face some challenges because of wasting too much time on meaningless things.
+
+### O(Options)
+The risk may exist in the accuracy of AR scanning to identify food calories. The risk may also be that the team members could not complete the task as planned due to the heavy burden of the coursework. The opportunity we have in the project may be that we can find and correct errors while constantly making mistakes.
+
+### R (Responses)
+As for the potential stakeholders, the people who want to use the application to monitoring exercise data will think that our sports function does not meet professional needs. Some users may be confused about the functionality on the interface when they use it. 
 
 
 
