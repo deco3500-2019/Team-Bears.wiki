@@ -107,6 +107,9 @@ Kvale, Steinar. ‘Interviews An Introduction to Qualitative Research Interviewi
 
 Anne Martin, George Scott, Lucy McCloughan, Janet Hanley, Rajeeb Rashid andBrian McKinstry. ‘2nd Behaviour Change Conference: Digital Health and Wellbeing’.  London, United Kingdom, 24 Feb - 25 Feb, 2016.
 
+## Appendix
+https://github.com/deco3500-2019/Team-Bears/wiki/Proposal-Appendix
+
 
 
 
