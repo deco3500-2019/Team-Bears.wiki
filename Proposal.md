@@ -47,8 +47,10 @@ In the diagram, we get some useful insights:
 - An interesting interface or function might be attractive to the user. In the interview, some user loses their active because of boring and single exercise interfaces.
 ### Target audience
 
-Based on interview
+-Based on interview
+
 In the interview we have done before, it shows us that young people are more interested in entertaining exercise and have a higher acceptable for new things. What is more, the traditional professional function is also important to young group.
+
 -Based on research paper
 
 In the paper we looked before, Martin and his group (Martin,2016) had done a research in the relationship between games and exercise in the attitude of adolescents. The paper shows that young people willing to exercise by playing games such as catch the goal balls. This gives us a huge inspiron in set our target audience in young group about 15- 30 years old.
