@@ -277,3 +277,6 @@ A：Draft 2 I think. It looks quite interesting to battle for zones. The most us
 
 
 
+
+
+
