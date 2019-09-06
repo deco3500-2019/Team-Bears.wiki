@@ -274,6 +274,16 @@ A：Draft 2 I think. It looks quite interesting to battle for zones. The most us
 ### Appendix 5 Affinity Diagram 
 ![imgur](https://imgur.com/HOkxCKh.png)
 
+### Appendix 6 Consent Form
+![imgur](https://imgur.com/CNYcSiZ.png)
+![imgur](https://imgur.com/ZVFQkx4.png)
+![imgur](https://imgur.com/Msv03H7.png)
+![imgur](https://imgur.com/V3aCubs.png)
+![imgur](https://imgur.com/0m1PYXG.png)
+![imgur](https://imgur.com/4NlBEVQ.png)
+![imgur](https://imgur.com/ns2YKo1.png)
+![imgur](https://imgur.com/XDJrKC9.png)
+![imgur](https://imgur.com/NgvYryh.png)
 
 
 
