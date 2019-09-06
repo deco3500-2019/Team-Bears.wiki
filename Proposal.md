@@ -45,6 +45,14 @@ In the diagram, we get some useful insights:
 - User is eager to know how many calories they eat and consume in the activities. The number will be a direct tool to inform them of the process of exercise.
 - Competitiveness might make people lose active when they know the contestant.  What is more, people will feel embarrassed when they find themselves in the bottle of the rank list and then lose motivation to continue struggle. As a result, we also get an idea from this insight by using the anonymous and random matching rule to avoid problems above.
 - An interesting interface or function might be attractive to the user. In the interview, some user loses their active because of boring and single exercise interfaces.
+### Target audience
+
+Based on interview
+In the interview we have done before, it shows us that young people are more interested in entertaining exercise and have a higher acceptable for new things. What is more, the traditional professional function is also important to young group.
+-Based on research paper
+
+In the paper we looked before, Martin and his group (Martin,2016) had done a research in the relationship between games and exercise in the attitude of adolescents. The paper shows that young people willing to exercise by playing games such as catch the goal balls. This gives us a huge inspiron in set our target audience in young group about 15- 30 years old.
+
 ### About our concept
 Our concept is a tool to help people prevent obesity and encourage people to participate in an exercise entertainingly and the format of our concept can be an application. As we all know, obesity is inseparable from the two factors of exercise and diet, so the application may have two main functions. 
 
