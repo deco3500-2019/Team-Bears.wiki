@@ -71,6 +71,8 @@ As for what I hope to achieve, I hope to learn more about the user experience in
 ### Yuanyuan Wei
 I am good at the interface design of the mobile application. I can use photoshop illustrator and XD. In the actual project, I think I can use my interface design to complete the application interface design. Data visualization design is also my strength. Besides, I am also good at data summary of user experience and can give iterative design through user feedback.
 
+My weakness is that I am not particularly good at codingg.  On the technical side, I could write a simple web page, but the complexity is not particularly skilled.  I still need to improve this aspect.  During the project evaluation phase, I am good at evaluating projects and are good at improving projects in iterative design.
+
 ### Yihe Chen
 I am good at video producing and photo taking. I can provide such visual materials for our teams. Some knowledge related to web design are also equipped, including Photoshop, html, css, and Python. I will try my best to support my team. I also do well in information analysis, which help organize the whole text more logical and trustworthy. But my weakness is coding, which is also a trouble for the whole working process. I am trying to study more relevant knowledge in this area. Last semester, I did a lot of work in prototype in human-interaction design course, which accumulate much experience of making a prototype. In this area, I have the ability to assist my teammate to complete the prototypes.
 
@@ -79,6 +81,10 @@ My bachelor degree is Television and Radio, which belongs to journalism college 
 
 
 ### Runan Chen
+My strength is being patient and willing to learn. Because of my undergraduate major is  international economy and trade, I have not been exposed to any code and design related knowledge before entering the University of Queensland. After the last semester of learning, I know some about the code. For example, I can use python for simple programming and organize the forms that the team needs. I can also use HTML to program some websites to help our team show the results. In addition, in terms of design, I understand that ADOBE software Photoshop and Axure which can help the team build high-fidelity prototypes.
+However, I also have some obvious shortcomings. Personally, I think my biggest drawback is procrastination. I am always used to leaving the task to the last moment, which sometimes will not only let me feel tired and also bring troubles to the team members.
+Through this teamwork, I hope I can learn more about code and design related knowledge. Secondly, I hope that my team members can supervise me to achieve the purpose of correcting the habit of procrastination. Finally, I hope that I can learn from this course that I can use the knowledge about social mobile computing and apply them to future works.
+
 
 ## Score Analysis 
 The SCORE analysis is a kind of strategy methodology and checklist. Like SWOT analysis, it can be used for quick assessment of strategic issues. In the next, we will analyse our project and team for S(Strengths), C(Challenges), O(Options) and R(Responses) four aspects.
