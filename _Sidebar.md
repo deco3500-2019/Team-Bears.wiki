@@ -42,7 +42,17 @@ Drawbacks/ Improvements in the future
 Week 9/ Week 11
  
 # Documentation
+1.Poster 
+(poster)
+2.Flyers
+(flyers)
+3.Prototype Link 
+4. Summary
+5. Research
+6. Design process
+7 Reflection
+8. Work Distribution
+9. Stand up summarised
 
- 
  
 
