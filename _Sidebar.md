@@ -19,9 +19,9 @@
  
 ##  Prototype
  
-1. [[Low fidelity Prototype and evaluation |https://github.com/deco3500-2019/Team-Bears/wiki/8.-Low-fidelity-Prototype-Details-about-Low--Evaluation]]
-2. [[Medium fidelity Prototype and evaluation|https://github.com/deco3500-2019/Team-Bears/wiki/9.-Medium-Prototype-Details-about-Me--Evaluation]]
-3. [[High Fidelity Prototype and evaluation|https://github.com/deco3500-2019/Team-Bears/wiki/10.-High-Fidelity-Prototype-Details-about-High---Evaluation]]
+1. [[Low fidelity Prototype  |https://github.com/deco3500-2019/Team-Bears/wiki/8.-Low-fidelity-Prototype-Details-about-Low--Evaluation]]
+2. [[Medium fidelity Prototype|https://github.com/deco3500-2019/Team-Bears/wiki/9.-Medium-Prototype-Details-about-Me--Evaluation]]
+3. [[High Fidelity Prototype|https://github.com/deco3500-2019/Team-Bears/wiki/10.-High-Fidelity-Prototype-Details-about-High---Evaluation]]
 4. [[Showcase|https://github.com/deco3500-2019/Team-Bears/wiki/11.-Showcase-Poster--Brochure---Pictures---Feedback]]
 5. [[Summary of prototype |https://github.com/deco3500-2019/Team-Bears/wiki/12.-Summary-of-prototype-Prototype]]
 6. [[Reflection|https://github.com/deco3500-2019/Team-Bears/wiki/13.-Reflection-Drawbacks--Improvements-in-the-future]]
