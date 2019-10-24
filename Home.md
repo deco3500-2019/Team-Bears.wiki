@@ -1,1 +1,1 @@
- Welcome to the Team-Bears wiki!
+ # Welcome to the Team-Bears wiki!
