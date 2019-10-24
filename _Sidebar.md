@@ -13,8 +13,8 @@
 
 ##  Proposal 
 
-1. [[Proposal|]]
-2. [[Proposal Appendix|]]
+1. [[Proposal|https://github.com/deco3500-2019/Team-Bears/wiki/Proposal]]
+2. [[Proposal Appendix|https://github.com/deco3500-2019/Team-Bears/wiki/Proposal-Appendix]]
 
  
 ##  Prototype
