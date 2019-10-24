@@ -2,7 +2,6 @@
 ![](https://s2.ax1x.com/2019/10/24/KNbySP.jpg)
 ![](https://s2.ax1x.com/2019/10/24/KNbvk9.jpg)
 ![](https://s2.ax1x.com/2019/10/24/KNq9l6.jpg)
-![](https://s2.ax1x.com/2019/10/24/KNqk0e.jpg)
 ![](https://s2.ax1x.com/2019/10/24/KNq37Q.jpg)
 ![](https://s2.ax1x.com/2019/10/24/KNqWjK.jpg)
 ![](https://s2.ax1x.com/2019/10/24/KNqoAH.jpg)
