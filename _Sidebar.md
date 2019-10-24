@@ -8,8 +8,7 @@ Interview questions and interview results
 [[reserach|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
  
 # Research
-1.Initial Background Research
-based on previous literature review 
+1.[[Initial Background Research |https://github.com/deco3500-2]]
 2. Additional Background Research
 Based on A6 concept  
 3.Domain Space
