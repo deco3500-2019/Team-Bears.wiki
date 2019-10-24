@@ -7,17 +7,17 @@
 
  
 ##  Research
-1.[[Initial Background Research |https://github.com/deco3500-2]]
+1. [[Initial Background Research |https://github.com/deco3500-2]]
 
-2.[[Additional Background Research |https://github.com/deco3500-2019/Team-Bears.wiki.git]]
+2. [[Additional Background Research |https://github.com/deco3500-2019/Team-Bears.wiki.git]]
 
-3.[[Domain Space|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
- 
+3. [[Domain Space|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
+
 ##  Proposal 
-1.[[Proposal |]]
 
-2.[[Proposal Appendix|]]
- 
+1. [[Proposal|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
+2. [[Proposal Appendix|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
+
  
 ##  Prototype
  
