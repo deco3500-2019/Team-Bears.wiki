@@ -7,7 +7,7 @@
 
  
 ##  Research
-1. [[Initial Background Research |https://github.com/deco3500-2]]
+1. [[Initial Background Research |https://github.com/deco3500-2019/Team-Bears/wiki/1.Initial-background-research]]
 2. [[Additional Background Research |https://github.com/deco3500-2019/Team-Bears.wiki.git]]
 3. [[Domain Space|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
 
