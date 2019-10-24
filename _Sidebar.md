@@ -3,7 +3,7 @@
 ##  Introduction
  
 ## Requirement
-1.[[Interviews and Results|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
+[[Interviews and Results|https://github.com/deco3500-2019/Team-Bears.wiki.git]]
 
  
 ##  Research
