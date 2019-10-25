@@ -8,7 +8,7 @@
  
 ##  Research
 1. [[Initial Background Research |https://github.com/deco3500-2019/Team-Bears/wiki/1.Initial-background-research]]
-2. [[Additional Background Research |https://github.com/deco3500-2019/Team-Bears/wiki/2.Aditional-background-research]]
+2. [[Additional Background Research |https://github.com/deco3500-2019/Team-Bears/wiki/2.-Additional-background-research]]
 3. [[Domain Space|https://github.com/deco3500-2019/Team-Bears/wiki/5.Domain-Space]]
 1. [[Possible User Scenarios|https://github.com/deco3500-2019/Team-Bears/wiki/Users-scenarios]]
 ##  Proposal 
