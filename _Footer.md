@@ -8,6 +8,7 @@
 # 3.Prototype Link 
 ### Access the prototype from this link
 > https://portfolioowen.000webhostapp.com/
+### Please use the off-campus network to open because UQ campus network can not open this webpage.
 
 # 4.Summary
 ### Domain:
