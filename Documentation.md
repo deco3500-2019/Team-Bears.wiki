@@ -1,6 +1,6 @@
 # 1.Poster 
 ![](https://s2.ax1x.com/2019/10/24/Kaiah6.jpg)
-# 2.Flyers
+# 2.Brochure
 ![](https://s2.ax1x.com/2019/10/24/KaCMEq.jpg)
 ![](https://s2.ax1x.com/2019/10/24/KapRQH.jpg)
 ![](https://s2.ax1x.com/2019/10/24/Ka9ah8.jpg)
