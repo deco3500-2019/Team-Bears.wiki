@@ -32,7 +32,7 @@
 
  
 ##  Documentation
-[[Documentation |https://github.com/deco3500-2019/Team-Bears/wiki/16.-Documentation]]
+[[Documentation |https://github.com/deco3500-2019/Team-Bears/wiki/Documentation]]
 
  
 
